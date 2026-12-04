@@ -103,7 +103,7 @@ dependencies {
     runtimeOnly("dev.engine-room.flywheel:flywheel-neoforge-${minecraft_version}:${flywheel_version}")
     implementation("com.tterrag.registrate:Registrate:${registrate_version}")
     implementation "maven.modrinth:eWiBLJ9R:8EtGIOFr" // Create: Power Grid 0.5.5.1
-    implementation "maven.modrinth:USgVjXsk:uDi14nbt" // Create: The Factory Must Grow 1.2.0
+    compileOnly "maven.modrinth:USgVjXsk:uDi14nbt" // Create: The Factory Must Grow 1.2.0
     implementation "maven.modrinth:lhGA9TYQ:1IiqEQGl"
 }
 
